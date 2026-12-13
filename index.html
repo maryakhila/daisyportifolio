@@ -1,138 +1,571 @@
 
-<section id="certifications">
-  <div class="container">
-    <div class="section-heading">
-      <p class="section-kicker">Learning achievements</p>
-      <h2>My Certifications</h2>
-      <p class="section-intro">
-        Explore my professional certifications, technical knowledge,
-        and continuous learning achievements.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daisy Mathew | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f3ff;
+      color: #24213b;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #211d3b;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      color: #c9b8ff;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #c9b8ff;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      color: #302956;
+      margin-bottom: 35px;
+      font-weight: bold;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      background: linear-gradient(135deg, #e8e1ff, #f8f6ff);
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #292344;
+      margin-bottom: 12px;
+    }
+
+    .hero h2 {
+      font-size: 21px;
+      color: #7663ad;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 25px;
+    }
+
+    .hero-avatar {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: #302956;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 85px;
+      font-weight: bold;
+      border: 8px solid #c9b8ff;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      background: #55458d;
+      color: white;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 5px 5px 5px 0;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #302956;
+      transform: translateY(-2px);
+    }
+
+    /* ABOUT */
+    .about-content {
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .about-content p {
+      margin-bottom: 18px;
+      text-align: justify;
+      font-size: 16px;
+    }
+
+    .about-content h3 {
+      color: #55458d;
+      margin: 22px 0 10px;
+      font-size: 21px;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(35, 25, 70, 0.08);
+      border-left: 5px solid #8e7ac5;
+    }
+
+    .project-card h3 {
+      color: #302956;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      text-align: justify;
+    }
+
+    /* CERTIFICATIONS */
+    .certifications-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .cert-card {
+      background: white;
+      padding: 23px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(35, 25, 70, 0.08);
+      border-top: 5px solid #8e7ac5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cert-card h3 {
+      color: #302956;
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+
+    .cert-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .cert-btn {
+      flex: 1;
+      text-align: center;
+      padding: 9px 7px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .cert-primary {
+      background: #55458d;
+      color: white;
+    }
+
+    .cert-secondary {
+      background: #e8e1ff;
+      color: #302956;
+    }
+
+    .cert-btn:hover {
+      transform: translateY(-3px);
+      opacity: 0.85;
+    }
+
+    /* WEEKLY TASKS */
+    .tasks-box {
+      max-width: 850px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(35, 25, 70, 0.08);
+    }
+
+    .tasks-box ul {
+      padding-left: 22px;
+    }
+
+    .tasks-box li {
+      margin: 10px 0;
+    }
+
+    /* CONTACT */
+    .contact-content {
+      text-align: center;
+    }
+
+    .contact-content p {
+      margin: 10px 0;
+    }
+
+    .contact-content a {
+      color: #55458d;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #211d3b;
+      color: white;
+      text-align: center;
+      padding: 22px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-wrap: wrap;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 15px;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero-avatar {
+        width: 160px;
+        height: 160px;
+        font-size: 60px;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+
+      .cert-actions {
+        gap: 7px;
+      }
+
+      .cert-btn {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Daisy Mathew</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <nav id="navbar">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#certifications" onclick="closeMenu()">Certifications</a>
+      <a href="#tasks" onclick="closeMenu()">Weekly Tasks</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Hi, I'm Daisy Mathew</h1>
+      <h2>Tech Enthusiast · Student · Creative Thinker · Lifelong Learner</h2>
+
+      <p>
+        Welcome to my personal portfolio! I am passionate about technology,
+        learning new skills, and exploring creative ideas. This website
+        showcases my academic journey, projects, certifications, and achievements.
+      </p>
+
+      <a href="#about" class="btn">Know More</a>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="hero-avatar">D</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+      <p>
+        Hello! I am Daisy Mathew, a passionate and enthusiastic learner
+        interested in technology, innovation, and personal development.
+        I enjoy exploring new concepts and improving my technical and
+        creative skills through continuous learning.
+      </p>
+
+      <p>
+        I am currently pursuing my Master's in Computer Systems at
+        Riga Nordic University, Latvia. My academic journey has helped
+        me develop an interest in computer science, artificial intelligence,
+        and modern technologies.
+      </p>
+
+      <p>
+        I believe that learning is a continuous process. I always try to
+        gain new knowledge, improve my abilities, and apply what I learn
+        through practical projects and activities.
+      </p>
+
+      <h3>Career Goal</h3>
+
+      <p>
+        My goal is to build a successful career in the technology field
+        by developing strong technical knowledge, gaining practical
+        experience, and contributing to innovative solutions.
+      </p>
+
+      <h3>My Motto</h3>
+
+      <p>
+        "Keep learning, keep growing, and turn every opportunity into
+        a step towards success."
       </p>
     </div>
+  </section>
 
-    <div class="cards-grid certifications-grid">
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
 
-      <!-- Certificate 1 -->
-      <article class="card cert-card">
-        <p class="cert-org">IBM</p>
-        <h3>AI Fundamentals: Foundations for Understanding AI</h3>
-        <p>Understanding the fundamental concepts and applications of Artificial Intelligence.</p>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>AI Employee Approval System</h3>
+
+        <p>
+          An AI-based project designed to support employee approval
+          processes. It focuses on using intelligent technology to
+          improve workflow efficiency and simplify decision-making.
+        </p>
+
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <h2 class="section-title">My Certifications</h2>
+
+    <div class="certifications-grid">
+
+      <div class="cert-card">
+        <h3>IBM AI Fundamentals: Foundations for Understanding AI</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate1.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation1.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate1.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation1.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 2 -->
-      <article class="card cert-card">
-        <p class="cert-org">IBM</p>
-        <h3>AI Fundamentals: Language and Vision in AI</h3>
-        <p>Exploring language processing, computer vision, and AI technologies.</p>
+      <div class="cert-card">
+        <h3>IBM AI Fundamentals: Language and Vision in AI</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate2.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation2.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate2.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation2.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 3 -->
-      <article class="card cert-card">
-        <p class="cert-org">AI Learning</p>
+      <div class="cert-card">
         <h3>AI Literacy</h3>
-        <p>Developing knowledge of AI concepts, opportunities, and responsible AI usage.</p>
         <div class="cert-actions">
-          <a href="certificates/certificate3.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation3.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate3.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation3.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 4 -->
-      <article class="card cert-card">
-        <p class="cert-org">AI Applications</p>
+      <div class="cert-card">
         <h3>AI-Enabled Applications for Customer Service</h3>
-        <p>Understanding how intelligent applications enhance customer service experiences.</p>
         <div class="cert-actions">
-          <a href="certificates/certificate4.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation4.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate4.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation4.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 5 -->
-      <article class="card cert-card">
-        <p class="cert-org">Artificial Intelligence</p>
+      <div class="cert-card">
         <h3>Artificial Intelligence Fundamentals</h3>
-        <p>Building foundational knowledge of AI technologies and their applications.</p>
         <div class="cert-actions">
-          <a href="certificates/certificate5.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation5.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate5.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation5.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 6 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
-        <h3>Certification 06</h3>
-        <p>Add your certification description here.</p>
+      <div class="cert-card">
+        <h3>Certification 6</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate6.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation6.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate6.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation6.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 7 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
-        <h3>Certification 07</h3>
-        <p>Add your certification description here.</p>
+      <div class="cert-card">
+        <h3>Certification 7</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate7.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation7.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate7.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation7.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 8 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
-        <h3>Certification 08</h3>
-        <p>Add your certification description here.</p>
+      <div class="cert-card">
+        <h3>Certification 8</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate8.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation8.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate8.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation8.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 9 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
-        <h3>Certification 09</h3>
-        <p>Add your certification description here.</p>
+      <div class="cert-card">
+        <h3>Certification 9</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate9.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation9.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate9.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation9.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 10 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
+      <div class="cert-card">
         <h3>Certification 10</h3>
-        <p>Add your certification description here.</p>
         <div class="cert-actions">
-          <a href="certificates/certificate10.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation10.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate10.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation10.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
-      <!-- Certificate 11 -->
-      <article class="card cert-card">
-        <p class="cert-org">Add Provider</p>
+      <div class="cert-card">
         <h3>Certification 11</h3>
-        <p>Add your certification description here.</p>
         <div class="cert-actions">
-          <a href="certificates/certificate11.pdf" target="_blank" class="cert-btn cert-primary">View Certificate ↗</a>
-          <a href="presentations/presentation11.pptx" target="_blank" class="cert-btn cert-secondary">View PPT ↗</a>
+          <a href="certificates/certificate11.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/presentation11.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
         </div>
-      </article>
+      </div>
 
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- WEEKLY TASKS -->
+  <section id="tasks">
+    <h2 class="section-title">Weekly Tasks</h2>
+
+    <div class="tasks-box">
+      <ul>
+        <li>Learning and exploring new technologies.</li>
+        <li>Working on academic projects and assignments.</li>
+        <li>Improving programming and technical skills.</li>
+        <li>Exploring Artificial Intelligence concepts.</li>
+        <li>Completing online courses and certifications.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-content">
+      <p>Email: <a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+
+      <p>GitHub:
+        <a href="https://github.com/maryakhila" target="_blank">
+          Visit My GitHub
+        </a>
+      </p>
+
+      <p>LinkedIn:
+        <a href="#" target="_blank">Visit My LinkedIn</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Daisy Mathew | Personal Portfolio</p>
+    <p>Designed with passion and creativity.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navbar").classList.toggle("active");
+    }
+
+    function closeMenu() {
+      document.getElementById("navbar").classList.remove("active");
+    }
+  </script>
+
+</body>
+</html>
