@@ -202,17 +202,18 @@
 
     .cert-actions {
       display: flex;
-      gap: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
       margin-top: 15px;
     }
 
     .cert-btn {
-      flex: 1;
+      flex: 1 1 90px;
       text-align: center;
       padding: 9px 7px;
       border-radius: 6px;
       text-decoration: none;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: bold;
       transition: 0.3s;
     }
@@ -227,27 +228,45 @@
       color: #302956;
     }
 
+    .cert-download {
+      background: #302956;
+      color: white;
+    }
+
     .cert-btn:hover {
       transform: translateY(-3px);
       opacity: 0.85;
     }
 
     /* WEEKLY TASKS */
-    .tasks-box {
-      max-width: 850px;
-      margin: auto;
+    .tasks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .task-card {
       background: white;
       padding: 25px;
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(35, 25, 70, 0.08);
+      border-left: 5px solid #8e7ac5;
+      transition: 0.3s;
     }
 
-    .tasks-box ul {
-      padding-left: 22px;
+    .task-card:hover {
+      transform: translateY(-5px);
     }
 
-    .tasks-box li {
-      margin: 10px 0;
+    .task-card h3 {
+      color: #55458d;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .task-card p {
+      text-align: justify;
+      margin-bottom: 15px;
     }
 
     /* CONTACT */
@@ -316,7 +335,7 @@
       }
 
       .cert-btn {
-        font-size: 12px;
+        font-size: 11px;
       }
     }
   </style>
@@ -429,88 +448,99 @@
       <div class="cert-card">
         <h3>IBM AI Fundamentals: Foundations for Understanding AI</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate1.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation1.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate1.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt1.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt1.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>IBM AI Fundamentals: Language and Vision in AI</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate2.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation2.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate2.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt2.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt2.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>AI Literacy</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate3.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation3.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate3.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt3.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt3.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>AI-Enabled Applications for Customer Service</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate4.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation4.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate4.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt4.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt4.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Artificial Intelligence Fundamentals</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate5.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation5.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate5.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt5.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt5.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Craft Precise Prompts for AI Models</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate6.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation6.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate6.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt6.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt6.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Explore Emerging Tech</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate7.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation7.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate7.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt7.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt7.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Generative AI Essentials: Using LLMs to Work with Data</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate8.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation8.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate8.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt8.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt8.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Getting Started with Generative AI</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate9.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation9.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate9.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt9.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt9.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Make Agentic AI Work for You</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate10.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation10.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate10.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt10.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt10.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
       <div class="cert-card">
         <h3>Retrieval-Augmented Generation for Enhanced AI Outputs</h3>
         <div class="cert-actions">
-          <a href="certificates/certificate11.pdf" target="_blank" class="cert-btn cert-primary">View Certificate</a>
-          <a href="presentations/presentation11.pptx" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="certificates/certificate11.jpg" target="_blank" class="cert-btn cert-primary">View Certificate</a>
+          <a href="presentations/ppt11.jpg" target="_blank" class="cert-btn cert-secondary">View PPT</a>
+          <a href="presentations/ppt11.pptx" download class="cert-btn cert-download">Download PPT</a>
         </div>
       </div>
 
@@ -521,14 +551,39 @@
   <section id="tasks">
     <h2 class="section-title">Weekly Tasks</h2>
 
-    <div class="tasks-box">
-      <ul>
-        <li>Learning and exploring new technologies.</li>
-        <li>Working on academic projects and assignments.</li>
-        <li>Improving programming and technical skills.</li>
-        <li>Exploring Artificial Intelligence concepts.</li>
-        <li>Completing online courses and certifications.</li>
-      </ul>
+    <div class="tasks-grid">
+
+      <div class="task-card">
+        <h3>Create Profile</h3>
+        <p>
+          Creating and updating my professional profile by highlighting
+          my education, technical skills, achievements, certifications,
+          and personal interests.
+        </p>
+        <a href="#" class="btn">View Profile</a>
+      </div>
+
+      <div class="task-card">
+        <h3>Job Preparation</h3>
+        <p>
+          Preparing for career opportunities by improving my resume,
+          practising interview questions, researching job roles,
+          and developing technical and communication skills.
+        </p>
+        <a href="#" class="btn">View Preparation</a>
+      </div>
+
+      <div class="task-card">
+        <h3>Create AI Agent Repository</h3>
+        <p>
+          Developing an AI Agent project and maintaining its source code
+          in a GitHub repository. This task focuses on exploring AI tools,
+          agent workflows, coding, and project documentation.
+        </p>
+        <a href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
+           target="_blank" class="btn">View GitHub Code</a>
+      </div>
+
     </div>
   </section>
 
@@ -537,15 +592,20 @@
     <h2 class="section-title">Contact Me</h2>
 
     <div class="contact-content">
-      <p>Email: <a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+      <p>
+        Email:
+        <a href="mailto:yourmail@example.com">yourmail@example.com</a>
+      </p>
 
-      <p>GitHub:
+      <p>
+        GitHub:
         <a href="https://github.com/maryakhila" target="_blank">
           Visit My GitHub
         </a>
       </p>
 
-      <p>LinkedIn:
+      <p>
+        LinkedIn:
         <a href="#" target="_blank">Visit My LinkedIn</a>
       </p>
     </div>
